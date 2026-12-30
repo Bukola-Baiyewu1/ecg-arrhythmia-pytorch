@@ -44,8 +44,7 @@ macro-F1 over N, S, V and F, as is common in the literature.
 | patient | beat + RR | none | 0.924 ± 0.013 | 0.363 ± 0.014 | 0.453 ± 0.018 | 0.97 | 0.04 | 0.88 | 0.00 | 0.00 |
 | patient | beat + RR | sqrt_inverse | 0.834 ± 0.067 | 0.371 ± 0.023 | 0.464 ± 0.028 | 0.86 | 0.32 | 0.91 | 0.03 | 0.00 |
 
-**What v2 shows:** _(3 sentences after your run: S recall and macro-F1 (N,S,V,F) with vs
-without RR features on the patient split, and what still fails.)_
+**What v2 shows:** with class weighting on, adding the RR features raised supraventricular (S) recall on new patients from 0.07 to 0.32 and ventricular (V) recall from 0.72 to 0.91, while accuracy stayed about the same (0.837 to 0.834). Five-class macro-F1 rose only slightly, from 0.348 to 0.371, and normal-beat recall fell from 0.89 to 0.86. Most S beats and almost all fusion (F) beats are still missed, so the model is not ready for real use.
 
 Plots from the best patient-split run: ![Confusion matrix](results/confusion_matrix.png)
 ![Learning curve](results/learning_curve.png).
