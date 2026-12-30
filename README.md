@@ -46,8 +46,7 @@ macro-F1 over N, S, V and F, as is common in the literature.
 
 **What v2 shows:** with class weighting on, adding the RR features raised supraventricular (S) recall on new patients from 0.07 to 0.32 and ventricular (V) recall from 0.72 to 0.91, while accuracy stayed about the same (0.837 to 0.834). Five-class macro-F1 rose only slightly, from 0.348 to 0.371, and normal-beat recall fell from 0.89 to 0.86. Most S beats and almost all fusion (F) beats are still missed, so the model is not ready for real use.
 
-Plots from the best patient-split run: ![Confusion matrix](results/confusion_matrix.png)
-![Learning curve](results/learning_curve.png).
+Full results: [v1 summary](results/summary.md) · [v2 summary](results/summary_v2.md) · [every v2 run](results/runs_v2.csv)
 
 ## Method
 
